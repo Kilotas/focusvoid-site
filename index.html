@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FocusVoid — конфиденциальность и поддержка</title>
+<style>
+  :root { --violet: #8B54F6; --glow: #D9A6FF; --card: #140D26; --stroke: rgba(139,84,246,.25); }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: #000; color: #EDE7F6;
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-image: radial-gradient(ellipse at top, rgba(74,28,158,.35), transparent 60%);
+    min-height: 100vh;
+  }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 20px 80px; }
+  h1 { font-size: 40px; margin: 0 0 4px; color: #fff; letter-spacing: -.5px; }
+  .tag { color: var(--glow); margin: 0 0 36px; }
+  section { background: var(--card); border: 1px solid var(--stroke); border-radius: 20px; padding: 24px 24px 12px; margin-bottom: 24px; }
+  h2 { color: #fff; font-size: 24px; margin: 0 0 12px; }
+  h3 { color: var(--glow); font-size: 17px; margin: 20px 0 4px; }
+  p, li { color: #CFC6DE; }
+  ul { padding-left: 20px; }
+  a { color: var(--glow); }
+  .muted { color: #8E84A3; font-size: 14px; }
+  nav a { margin-right: 16px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>FocusVoid</h1>
+  <p class="tag">Блокировка отвлекающих приложений на iPhone</p>
+  <nav><a href="#privacy">Конфиденциальность</a><a href="#support">Поддержка</a><a href="#en">English</a></nav>
+  <br>
+
+  <section id="privacy">
+    <h2>Политика конфиденциальности</h2>
+    <p class="muted">Действует с 29 ноября 2026 г.</p>
+
+    <h3>Коротко</h3>
+    <p>FocusVoid не собирает, не хранит на серверах и никому не передаёт ваши данные. У приложения нет серверов, аналитики, рекламы и трекинга.</p>
+
+    <h3>Экранное время</h3>
+    <p>Для блокировки FocusVoid использует системный механизм Apple «Экранное время» (Family Controls). Приложения, категории и сайты, которые вы выбираете, Apple передаёт нам только в виде зашифрованных токенов: мы не видим их названий и не знаем, как вы ими пользуетесь.</p>
+
+    <h3>Что хранится на устройстве</h3>
+    <ul>
+      <li>ваши наборы, расписания, лимиты и настройки строгости;</li>
+      <li>статистика: время в фокусе, число попыток открыть заблокированное, паузы.</li>
+    </ul>
+    <p>Всё это хранится только на вашем iPhone и удаляется вместе с приложением.</p>
+
+    <h3>Уведомления</h3>
+    <p>Напоминания о расписаниях и лимитах — локальные: их создаёт сам телефон, без интернета.</p>
+
+    <h3>Дети</h3>
+    <p>FocusVoid — инструмент самоконтроля для владельца телефона, а не родительский контроль. Мы не собираем данных ни о ком, включая детей.</p>
+
+    <h3>Изменения</h3>
+    <p>Если политика изменится, новая версия появится на этой странице с новой датой.</p>
+  </section>
+
+  <section id="support">
+    <h2>Поддержка</h2>
+    <h3>Блокировка не срабатывает</h3>
+    <p>Проверьте: Настройки → Экранное время → включено, и FocusVoid разрешён доступ к нему. Если доступ отключить, блокировки снимаются — так устроена iOS.</p>
+    <h3>Не вижу названий приложений в FocusVoid</h3>
+    <p>Это защита приватности Apple: приложению доступны только зашифрованные токены, поэтому названия показывает только системный экран выбора.</p>
+    <h3>Как снять блокировку</h3>
+    <p>В обычном режиме — удерживайте кнопку «Удерживай, чтобы разблокировать» 10 секунд. В мягком — кнопка «Пауза 5 минут» на экране блокировки. В строгом режиме блок держится до конца по замыслу.</p>
+    <h3>Связаться с нами</h3>
+    <p>Пишите на <a href="mailto:alendos87@gmail.com">alendos87@gmail.com</a> — ответим в течение пары дней.</p>
+  </section>
+
+  <section id="en">
+    <h2>Privacy (English)</h2>
+    <p>FocusVoid does not collect, store on servers, or share any personal data. There are no servers, analytics, ads or tracking. Blocking uses Apple's Screen Time (Family Controls) API: selected apps, categories and websites are opaque tokens — we cannot see their names or your usage. Your sets, schedules, limits and statistics stay on your iPhone and are deleted with the app. Notifications are local. Support: <a href="mailto:alendos87@gmail.com">alendos87@gmail.com</a>.</p>
+  </section>
+</main>
+</body>
+</html>
